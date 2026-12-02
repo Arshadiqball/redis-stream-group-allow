@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "invoice-workers",
+    "invoice-audit"
+  ],
+  "used": [
+    "invoice-workers"
+  ]
+}
